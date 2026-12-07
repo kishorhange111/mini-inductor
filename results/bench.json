@@ -1,0 +1,255 @@
+{
+ "meta": {
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "cores": 8,
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "rows": [
+  {
+   "workload": "softmax",
+   "shapes": [
+    [
+     4096,
+     2048
+    ]
+   ],
+   "eager": {
+    "ops": 5,
+    "bytes": 268500992
+   },
+   "unfused": {
+    "kernels": 5,
+    "externs": 0,
+    "bytes": 268500992,
+    "buffers": 5
+   },
+   "fused": {
+    "kernels": 1,
+    "externs": 0,
+    "bytes": 67108864,
+    "buffers": 1
+   },
+   "numpy_ms": 96.4862999971956,
+   "unfused_ms_1t": 44.71460008062422,
+   "unfused_ms_8t": 19.124799990095198,
+   "fused_ms_1t": 33.2660999847576,
+   "fused_ms_8t": 13.660399941727519
+  },
+  {
+   "workload": "layernorm",
+   "shapes": [
+    [
+     4096,
+     2048
+    ],
+    [
+     2048
+    ],
+    [
+     2048
+    ]
+   ],
+   "eager": {
+    "ops": 11,
+    "bytes": 402866176
+   },
+   "unfused": {
+    "kernels": 11,
+    "externs": 0,
+    "bytes": 402866176,
+    "buffers": 11
+   },
+   "fused": {
+    "kernels": 1,
+    "externs": 0,
+    "bytes": 67125248,
+    "buffers": 1
+   },
+   "numpy_ms": 120.89290004223585,
+   "unfused_ms_1t": 51.2425999622792,
+   "unfused_ms_8t": 28.234299970790744,
+   "fused_ms_1t": 23.217399953864515,
+   "fused_ms_8t": 10.690600029192865
+  },
+  {
+   "workload": "rmsnorm",
+   "shapes": [
+    [
+     4096,
+     2048
+    ],
+    [
+     2048
+    ]
+   ],
+   "eager": {
+    "ops": 7,
+    "bytes": 235020288
+   },
+   "unfused": {
+    "kernels": 7,
+    "externs": 0,
+    "bytes": 235020288,
+    "buffers": 7
+   },
+   "fused": {
+    "kernels": 1,
+    "externs": 0,
+    "bytes": 67117056,
+    "buffers": 1
+   },
+   "numpy_ms": 74.13620001170784,
+   "unfused_ms_1t": 33.87260006275028,
+   "unfused_ms_8t": 18.61190004274249,
+   "fused_ms_1t": 20.484299981035292,
+   "fused_ms_8t": 9.52789990697056
+  },
+  {
+   "workload": "gelu",
+   "shapes": [
+    [
+     4096,
+     2048
+    ]
+   ],
+   "eager": {
+    "ops": 9,
+    "bytes": 738197504
+   },
+   "unfused": {
+    "kernels": 9,
+    "externs": 0,
+    "bytes": 738197504,
+    "buffers": 9
+   },
+   "fused": {
+    "kernels": 1,
+    "externs": 0,
+    "bytes": 67108864,
+    "buffers": 1
+   },
+   "numpy_ms": 227.35230007674545,
+   "unfused_ms_1t": 87.17469999101013,
+   "unfused_ms_8t": 44.47740002069622,
+   "fused_ms_1t": 29.587400029413402,
+   "fused_ms_8t": 11.871900060214102
+  },
+  {
+   "workload": "cross_entropy",
+   "shapes": [
+    [
+     1024,
+     32000
+    ],
+    [
+     1024,
+     32000
+    ]
+   ],
+   "eager": {
+    "ops": 11,
+    "bytes": 1572909068
+   },
+   "unfused": {
+    "kernels": 11,
+    "externs": 0,
+    "bytes": 1572909068,
+    "buffers": 11
+   },
+   "fused": {
+    "kernels": 2,
+    "externs": 0,
+    "bytes": 262152196,
+    "buffers": 2
+   },
+   "numpy_ms": 469.91590003017336,
+   "unfused_ms_1t": 161.90730000380427,
+   "unfused_ms_8t": 77.48680002987385,
+   "fused_ms_1t": 61.06320000253618,
+   "fused_ms_8t": 15.997299924492836
+  },
+  {
+   "workload": "mlp",
+   "shapes": [
+    [
+     512,
+     1024
+    ],
+    [
+     1024,
+     4096
+    ],
+    [
+     4096
+    ],
+    [
+     4096,
+     1024
+    ]
+   ],
+   "eager": {
+    "ops": 12,
+    "bytes": 255868928
+   },
+   "unfused": {
+    "kernels": 10,
+    "externs": 2,
+    "bytes": 255868928,
+    "buffers": 12
+   },
+   "fused": {
+    "kernels": 1,
+    "externs": 2,
+    "bytes": 71319552,
+    "buffers": 3
+   },
+   "numpy_ms": 175.43399997521192,
+   "unfused_ms_1t": 105.70000007282943,
+   "unfused_ms_8t": 104.25540001597255,
+   "fused_ms_1t": 96.28509997855872,
+   "fused_ms_8t": 83.4496000315994
+  },
+  {
+   "workload": "attention",
+   "shapes": [
+    [
+     16,
+     512,
+     64
+    ],
+    [
+     16,
+     512,
+     64
+    ],
+    [
+     16,
+     512,
+     64
+    ]
+   ],
+   "eager": {
+    "ops": 8,
+    "bytes": 209846272
+   },
+   "unfused": {
+    "kernels": 7,
+    "externs": 2,
+    "bytes": 214040576,
+    "buffers": 9
+   },
+   "fused": {
+    "kernels": 2,
+    "externs": 2,
+    "bytes": 79691776,
+    "buffers": 4
+   },
+   "numpy_ms": 95.23520001675934,
+   "unfused_ms_1t": 46.109899994917214,
+   "unfused_ms_8t": 28.164200019091368,
+   "fused_ms_1t": 42.550900019705296,
+   "fused_ms_8t": 21.88650006428361
+  }
+ ]
+}
