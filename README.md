@@ -11,11 +11,13 @@ import numpy as np
 import minductor as mi
 from minductor import ops
 
+
 @mi.compile
 def softmax(x):
     m = x.max(-1, keepdims=True)
     e = ops.exp(x - m)
     return e / e.sum(-1, keepdims=True)
+
 
 y = softmax(np.random.randn(4096, 2048).astype(np.float32))  # traced, compiled, cached
 ```
